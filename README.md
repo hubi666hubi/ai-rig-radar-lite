@@ -5,7 +5,7 @@ Free, MIT-licensed sample slice from **AI Rig Radar 2027**: a local LLM hardware
 > **This repo is the free LITE sample (13 `VER` flagship models × 6 quantizations = 78 rows).**  
 > Need the full **36-model / 216-row matrix** (13 `VER` + 23 `EST`), interactive **hardware auto-scanner + upgrade simulator** (`RTX 4090`, `RTX 5090`, `Strix Halo 128 GB`, `Mac mini M5 Pro 64 GB`, `M5 Ultra 96/256/512 GB`), local **Cyber-HUD**, and **CSV/JSONL/DuckDB** exports?  
 > **Try the live calculator -> [AI Rig Radar 2027 Interactive Showcase](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)**  
-> **Full edition storefront -> [Data Oracle Labs on Gumroad](https://oraclepantheon.gumroad.com/)**
+> **Get it on Gumroad -> [Free LITE (`$0+`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite) · [Core (`$29`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core) · [Pro Bundle (`$79`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro)**
 
 ---
 
@@ -72,9 +72,9 @@ What `sample_queries.sql` runs:
 
 - **Interactive Browser Showcase (Live):** Hardware auto-sizing calculator & matrix preview ([data-oracle-labs-radar.hubi666hubi.workers.dev](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite))
 - **Companion Dataset (Hugging Face):** LITE matrix + live OpenRouter free endpoints ([horus73/ai-rig-radar-lite](https://huggingface.co/datasets/horus73/ai-rig-radar-lite))
-- **`$0+` Lead Magnet (Gumroad):** This LITE pack + quick-start cheat sheet ([oraclepantheon.gumroad.com](https://oraclepantheon.gumroad.com/))
-- **`$29` Core:** Full 36-model / 216-row dataset (`CSV` / `JSONL` / `DuckDB`) + AI Rig Radar scanner & upgrade simulator
-- **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities
+- **`$0+` Lead Magnet (Gumroad):** This LITE pack + quick-start cheat sheet ([ai-rig-radar-2027-lite](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite))
+- **`$29` Core:** Full 36-model / 216-row dataset (`CSV` / `JSONL` / `DuckDB`) + AI Rig Radar scanner & upgrade simulator ([ai-rig-radar-2027-core](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core))
+- **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities ([ai-rig-radar-2027-pro](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro))
 - **`$15/mo` Live Oracle Pass:** Weekly refreshed matrices, model/price deltas, and arbitrage briefs
 
 ---
