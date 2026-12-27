@@ -1,10 +1,10 @@
 -- AI Rig Radar 2027 (LITE Sample) — DuckDB Starter Queries
 -- Usage: duckdb -c ".read sample_queries.sql"
--- Baseline CSV: 13 verified flagship models x 6 quantizations = 78 rows
--- Reference hardware snapshot: 16 GB VRAM simulated baseline, 8,192-token FP16 KV cache.
+-- Baseline CSV (v4.0): 14 verified flagship models x 6 quantizations = 84 rows (incl. tencent/hy4.1-flash)
+-- Reference hardware snapshot: 32 GB VRAM simulated baseline (RTX 5090-class, ~1,290 GB/s effective), 8,192-token FP16 KV cache.
 -- Note: est_tok_per_sec values are analytical bandwidth/active-weight estimates (not wall-clock benchmarks).
 
--- Query 1: Best models that fit 100% inside 16 GB VRAM without CPU offload (sorted by est_tok_per_sec)
+-- Query 1: Best models that fit 100% inside 32 GB VRAM without CPU offload (sorted by est_tok_per_sec)
 SELECT
     model_id,
     category,

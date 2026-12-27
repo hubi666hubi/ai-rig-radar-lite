@@ -1,9 +1,9 @@
-# AI Rig Radar 2027 — LITE Sample (Data Oracle Labs)
+# AI Rig Radar 2027 — LITE Sample v4.0 (Data Oracle Labs)
 
 Free, MIT-licensed sample slice from **AI Rig Radar 2027**: a local LLM hardware compatibility, MoE active-parameter, GQA KV-cache, and quantization matrix in DuckDB-ready CSV format.
 
-> **This repo is the free LITE sample (13 `VER` flagship models × 6 quantizations = 78 rows).**  
-> Need the full **36-model / 216-row matrix** (13 `VER` + 23 `EST`), interactive **hardware auto-scanner + upgrade simulator** (`RTX 4090`, `RTX 5090`, `Strix Halo 128 GB`, `Mac mini M5 Pro 64 GB`, `M5 Ultra 96/256/512 GB`), local **Cyber-HUD**, and **CSV/JSONL/DuckDB** exports?  
+> **This repo is the free v4.0 LITE sample (14 `VER` flagship models × 6 quantizations = 84 rows, incl. `tencent/hy4.1-flash`).**  
+> Need the full **37-model / 222-row matrix** (14 `VER` + 23 `EST`), interactive **hardware auto-scanner + upgrade simulator** (`RTX 4090`, `RTX 5090`, `Strix Halo 128 GB`, `Mac mini M5 Pro 64 GB`, `M5 Ultra 96/256/512 GB`), local **Cyber-HUD**, and **CSV/JSONL/DuckDB** exports? *(Note: the Gumroad `$0+` LITE download currently bundles the prior 13 `VER` / 78-row baseline; this GitHub/HF v4.0 CSV adds `tencent/hy4.1-flash`.)*  
 > **Try the live calculator -> [AI Rig Radar 2027 Interactive Showcase](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)**  
 > **Get it on Gumroad -> [Free LITE (`$0+`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite) · [Core (`$29`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core) · [Pro Bundle (`$79`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro)**
 
@@ -13,7 +13,7 @@ Free, MIT-licensed sample slice from **AI Rig Radar 2027**: a local LLM hardware
 
 Every model and hardware preset in AI Rig Radar 2027 carries an explicit data-provenance label so you never confuse confirmed architecture specs with modeled estimates:
 
-- **`VER` (`spec_source = "verified"`):** Architecture counts (total/active parameters, layers, KV heads, head dimensions, context window, license) cross-checked against public model releases/specs. **All 13 models / 78 rows in this LITE CSV are `VER`.**
+- **`VER` (`spec_source = "verified"`):** Architecture counts (total/active parameters, layers, KV heads, head dimensions, context window, license) cross-checked against public model releases/specs. **All 14 models / 84 rows in this v4.0 LITE CSV are `VER`.**
 - **`EST` (`spec_source = "estimated"`):** Legacy baseline or projected specs included in the full Core/Pro dataset and simulator (e.g., `mac-studio-m5-ultra-192g` is flagged `EST` because official Apple M5 Ultra ships in `96 / 256 / 512 GB`).
 - **Speed metric disclaimer:** `est_tok_per_sec` is a **modeled roofline estimate** derived from memory bandwidth divided by active decode weight bytes (`active_params_b`), with offload penalties for hybrid GPU+RAM execution. Real wall-clock throughput varies by backend (`llama.cpp`, `MLX`, `vLLM`, `Ollama`), batch size, prompt length, and thermal limits.
 
@@ -21,13 +21,14 @@ Every model and hardware preset in AI Rig Radar 2027 carries an explicit data-pr
 
 ## Snapshot Summary (`ai_rig_radar_sample.csv`)
 
-- **Rows:** 78 (13 verified flagship models × 6 quantizations: `IQ2_XXS`, `Q3_K_M`, `Q4_K_M`, `Q5_K_M`, `Q6_K`, `Q8_0`)
-- **Models included (all `VER`, 9 MoE + 4 Dense):** `gpt-oss-20b`, `gpt-oss-120b`, `gemma-4-12b`, `gemma-4-26b-a4b`, `gemma-4-31b`, `qwen3.8-27b`, `qwen3.8-flash-next`, `qwen3-30b-a3b`, `qwen3-235b-a22b`, `llama-4-scout`, `deepseek-v4-flash`, `glm-5.3-flash`, `muse-glimmer-1.5-30b`
-- **Reference profile used to pre-compute CSV columns:** Simulated 16 GB VRAM GPU baseline, `context_len = 8192`, `kv_quant = FP16`. (The full tool dynamically recomputes footprints for your real GPU/RAM, arbitrary context lengths, and `Q8_0` / `FP16` KV cache.)
+- **Rows:** 84 (14 verified flagship models × 6 quantizations: `IQ2_XXS`, `Q3_K_M`, `Q4_K_M`, `Q5_K_M`, `Q6_K`, `Q8_0`)
+- **Models included (all `VER`, 10 MoE + 4 Dense):** `gpt-oss-20b`, `gpt-oss-120b`, `gemma-4-12b`, `gemma-4-26b-a4b`, `gemma-4-31b`, `qwen3.8-27b`, `qwen3.8-flash-next`, `qwen3-30b-a3b`, `qwen3-235b-a22b`, `llama-4-scout`, `deepseek-v4-flash`, `glm-5.3-flash`, `muse-glimmer-1.5-30b`, `tencent/hy4.1-flash`
+- **Reference profile used to pre-compute CSV columns:** Simulated 32 GB VRAM GPU baseline (RTX 5090-class, ~1,290 GB/s effective bandwidth), `context_len = 8192`, `kv_quant = FP16`. (The full tool dynamically recomputes footprints for your real GPU/RAM, arbitrary context lengths, and `Q8_0` / `FP16` KV cache.)
+- **Latest OpenRouter Live Snapshot #2 (`2026-12-27T09:23:56Z`):** **496** total endpoints across **67** providers (**18** free `$0/$0`, **200** open-weight; `+1` new vs snapshot #1: `meta/muse-glimmer-1.5:tee`). Full free-endpoint CSV is published in the companion [Hugging Face dataset](https://huggingface.co/datasets/horus73/ai-rig-radar-lite).
 
 ### Highlight: 2026 Memory Capacity vs. Bandwidth Trade-Off (`Q4_K_M`, 32K ctx, `Q8_0` KV)
 
-Modeled numbers computed directly by `ai_rig_radar_2027.py` (all 9 models below are `VER`):
+Modeled numbers computed directly by `ai_rig_radar_2027.py` (all 10 models below are `VER`):
 
 | Model (Total / Active) | Req. Memory | RTX 5090 32 GB (1,792 GB/s, 575 W, ~$1,999 `VER`) | Strix Halo 128 GB (256 GB/s, 120 W, ~$2,199 `VER`*) | M5 Ultra 256 GB (1,229 GB/s, 270 W `VER`) |
 | :--- | :---: | :---: | :---: | :---: |
@@ -38,10 +39,13 @@ Modeled numbers computed directly by `ai_rig_radar_2027.py` (all 9 models below 
 | `llama-4-scout` (109B / 17B MoE) | 72.73 GB | 6.4 tok/s (42% hybrid) | **14.3 tok/s** (100% unified) | **68.7 tok/s** (100% unified) |
 | `gpt-oss-120b` (117B / 5.1B MoE) | 76.58 GB | 20.8 tok/s (41% hybrid) | **47.4 tok/s** (100% unified) | **227.4 tok/s** (100% unified) |
 | `qwen3.8-flash-next` (125B / 6B MoE) | 81.70 GB | 17.2 tok/s (38% hybrid) | **40.7 tok/s** (100% unified) | **195.5 tok/s** (100% unified) |
+| `tencent/hy4.1-flash` (220.3B / 11.3B MoE) | 142.55 GB | OOM | OOM | **108.5 tok/s** (100% unified) |
 | `deepseek-v4-flash` (284B / 13B MoE) | 183.61 GB | OOM (64 GB RAM host) | OOM | **93.9 tok/s** (100% unified) |
 | `glm-5.3-flash` (320B / 18B MoE) | 206.92 GB | OOM (64 GB RAM host) | OOM | **67.8 tok/s** (100% unified) |
 
 \*Strix Halo 128 GB bandwidth/specs are `VER` (256 GB/s LPDDR5X-8000 peak / ~215 GB/s real); mini-PC retail price is estimated (`~$2,199`). Note: Meta's official `muse-glimmer-1.5-30b` INT4/NVFP4 + 4-bit KV checkpoints report ~22.1/21.8 GiB at 1M ctx excluding 2.5–3.5 GiB runtime buffers (512K fits on 24 GB VRAM, or 1M with vision encoder offloaded to CPU).
+
+New deep-dive hardware guide: **[Tencent Hy4.1 Flash MoE & VRAM Guide](https://data-oracle-labs-radar.hubi666hubi.workers.dev/compare/tencent-hy4-1-flash-moe-guide.html)** (12 sparse MLA + 30 SWA-512 layers, 220.26B total / 11.3B active, OpenRouter API `$0.035/$0.1405` per 1M).
 
 ---
 
@@ -54,7 +58,7 @@ duckdb -c ".read sample_queries.sql"
 ```
 
 What `sample_queries.sql` runs:
-1. **16 GB VRAM Fit Leaderboard** — models running 100% on GPU (`FULL_GPU_FAST` / `TIGHT_GPU`) ranked by modeled `est_tok_per_sec`.
+1. **32 GB VRAM Fit Leaderboard** — models running 100% on GPU (`FULL_GPU_FAST` / `TIGHT_GPU`) ranked by modeled `est_tok_per_sec`.
 2. **MoE vs. Dense Efficiency** — active parameter % vs. total footprint at `Q4_K_M`.
 3. **Quantization Memory Tier Ladder** — minimum memory tier (`16 / 32 / 96 / 128 / 256 GB`) for `IQ2_XXS`, `Q3_K_M`, `Q4_K_M`, and `Q8_0`.
 
@@ -64,16 +68,17 @@ What `sample_queries.sql` runs:
 
 | File | Description |
 | :--- | :--- |
-| `ai_rig_radar_sample.csv` | 78-row `VER` flagship matrix (13 models × 6 quants, 30 columns) |
+| `ai_rig_radar_sample.csv` | 84-row `VER` flagship matrix v4.0 (14 models × 6 quants, 30 columns, incl. `tencent/hy4.1-flash`) |
 | `sample_queries.sql` | 3 ready-to-run DuckDB SQL queries |
 | `LICENSE` | MIT License |
 
 ## Full Edition & Product Ladder
 
 - **Interactive Browser Showcase (Live):** Hardware auto-sizing calculator & matrix preview ([data-oracle-labs-radar.hubi666hubi.workers.dev](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite))
+- **Tencent Hy4.1 Flash Guide (New):** Sparse MLA + Engram memory sizing breakdown ([tencent-hy4-1-flash-moe-guide.html](https://data-oracle-labs-radar.hubi666hubi.workers.dev/compare/tencent-hy4-1-flash-moe-guide.html))
 - **Companion Dataset (Hugging Face):** LITE matrix + live OpenRouter free endpoints ([horus73/ai-rig-radar-lite](https://huggingface.co/datasets/horus73/ai-rig-radar-lite))
-- **`$0+` Lead Magnet (Gumroad):** This LITE pack + quick-start cheat sheet ([ai-rig-radar-2027-lite](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite))
-- **`$29` Core:** Full 36-model / 216-row dataset (`CSV` / `JSONL` / `DuckDB`) + AI Rig Radar scanner & upgrade simulator ([ai-rig-radar-2027-core](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core))
+- **`$0+` Lead Magnet (Gumroad):** 13 `VER` / 78-row starter bundle + quick-start cheat sheet ([ai-rig-radar-2027-lite](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)) — *v4.0 GitHub/HF CSV adds `tencent/hy4.1-flash` (`14 VER / 84 rows`)*
+- **`$29` Core:** Full 37-model / 222-row dataset (`CSV` / `JSONL` / `DuckDB`) + AI Rig Radar scanner & upgrade simulator ([ai-rig-radar-2027-core](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core))
 - **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities ([ai-rig-radar-2027-pro](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro))
 - **`$15/mo` Live Oracle Pass:** Weekly refreshed matrices, model/price deltas, and arbitrage briefs
 
