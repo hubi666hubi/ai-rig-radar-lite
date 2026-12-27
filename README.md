@@ -70,7 +70,19 @@ What `sample_queries.sql` runs:
 | :--- | :--- |
 | `ai_rig_radar_sample.csv` | 84-row `VER` flagship matrix v4.0 (14 models × 6 quants, 30 columns, incl. `tencent/hy4.1-flash`) |
 | `sample_queries.sql` | 3 ready-to-run DuckDB SQL queries |
+| `.github/workflows/openrouter-sentinel.yml` | Scheduled 6-hour OpenRouter Sentinel GitHub Actions workflow (`workflow_dispatch` enabled) |
+| `automation/sentinel_runner.py` | Zero-dependency Python 3 stdlib snapshot, price-diff & webhook alert runner |
+| `automation/n8n_openrouter_alert_workflow.json` | Importable n8n workflow polling Sentinel alerts every 6h and posting to Discord |
+| `mcp/ai_rig_radar_mcp.py` | Zero-dependency local stdio MCP server (4 tools for VRAM fit, rig comparison, arbitrage & CLI generation) |
 | `LICENSE` | MIT License |
+
+## Automation & MCP (v5.1)
+
+Zero-dependency templates for continuous OpenRouter tracking and local AI coding assistant integration:
+
+- **OpenRouter Sentinel (6h GitHub Actions):** `.github/workflows/openrouter-sentinel.yml` schedules `cron: "0 */6 * * *"` (plus manual `workflow_dispatch`) to run `sentinel_runner.py`, commit changed snapshots/state (`openrouter_free_latest.csv`, `sentinel_state.json`), open or comment on a `sentinel-alert` Issue on actionable changes (new `$0` models, ≥10% price drops, ≥25% hikes), and optionally ping `DISCORD_WEBHOOK_URL` / `SLACK_WEBHOOK_URL` secrets. *(Note: the template invokes `scripts/sentinel_runner.py`; adjust that path to `automation/sentinel_runner.py` before enabling Actions in this layout.)*
+- **Local stdio MCP Server:** `mcp/ai_rig_radar_mcp.py` implements JSON-RPC 2.0 over stdio (protocol `2024-11-05`) with zero external packages for Claude Code, Cursor, Windsurf, and Cline. Exposes 4 tools: `check_vram_fit`, `compare_rigs`, `openrouter_arbitrage`, and `generate_cli_command` *(expects the companion Core/Pro `data.json`, `live_diff_teaser.json`, and `live_diff_details.json` files under `../web_showcase_v5/public/`)*.
+- **n8n Webhook Alert Template:** `automation/n8n_openrouter_alert_workflow.json` polls the live Sentinel alerts feed (`https://data-oracle-openrouter-sentinel.hubi666hubi.workers.dev/api/alerts`) every 6 hours, filters for `actionable_count > 0`, formats a compact summary, and posts to `$env.DISCORD_WEBHOOK_URL` (no secrets stored inside the JSON).
 
 ## Full Edition & Product Ladder
 

@@ -1,0 +1,98 @@
+{
+  "name": "Data Oracle Labs — OpenRouter Price & Free Model Alerts (v5.1)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 6
+            }
+          ]
+        }
+      },
+      "id": "schedule-6h",
+      "name": "Every 6 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://data-oracle-openrouter-sentinel.hubi666hubi.workers.dev/api/alerts",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "http-alerts",
+      "name": "Fetch Sentinel Alerts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.latest?.actionable_count || 0 }}",
+              "operation": "larger",
+              "value2": 0
+            }
+          ]
+        }
+      },
+      "id": "if-actionable",
+      "name": "Actionable Delta?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [660, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const l = $input.first().json.latest;\nconst lines = [\n  `Data Oracle Sentinel (${l.generated_at_utc})`,\n  `Actionable: ${l.actionable_count} | SHA: ${l.raw_sha256_prefix}`\n];\nif (l.new_free_models?.length) lines.push('NEW FREE: ' + l.new_free_models.slice(0,5).map(m => m.id).join(', '));\nif (l.price_drops?.length) lines.push('DROPS >=10%: ' + l.price_drops.slice(0,5).map(m => `${m.id} (${m.prompt_delta_pct}%)`).join(', '));\nif (l.price_hikes?.length) lines.push('HIKES >=25%: ' + l.price_hikes.slice(0,5).map(m => `${m.id} (+${Math.max(m.prompt_delta_pct||0, m.completion_delta_pct||0)}%)`).join(', '));\nlines.push('HUD: https://data-oracle-labs-radar.hubi666hubi.workers.dev/#pricediff');\nreturn [{ json: { content: lines.join('\\n') } }];"
+      },
+      "id": "format-msg",
+      "name": "Format Alert Text",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [880, 220]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.DISCORD_WEBHOOK_URL }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ content: $json.content }) }}",
+        "options": {}
+      },
+      "id": "discord-notify",
+      "name": "POST Discord Webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1120, 220]
+    }
+  ],
+  "connections": {
+    "Every 6 Hours": {
+      "main": [[{ "node": "Fetch Sentinel Alerts", "type": "main", "index": 0 }]]
+    },
+    "Fetch Sentinel Alerts": {
+      "main": [[{ "node": "Actionable Delta?", "type": "main", "index": 0 }]]
+    },
+    "Actionable Delta?": {
+      "main": [[{ "node": "Format Alert Text", "type": "main", "index": 0 }], []]
+    },
+    "Format Alert Text": {
+      "main": [[{ "node": "POST Discord Webhook", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "notes": "Set DISCORD_WEBHOOK_URL in n8n environment variables before activating. Never store webhook secrets inside exported workflow JSON."
+  }
+}

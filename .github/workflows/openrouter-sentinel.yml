@@ -1,0 +1,76 @@
+name: OpenRouter Sentinel (6h)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sentinel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run pure-stdlib OpenRouter Sentinel
+        id: run_sentinel
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          python3 scripts/sentinel_runner.py --out-dir data/sentinel
+
+      - name: Commit updated snapshot if changed
+        if: steps.run_sentinel.outputs.changed == 'true'
+        run: |
+          git config user.name "data-oracle-sentinel[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sentinel/openrouter_free_latest.csv data/sentinel/sentinel_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sentinel): ${{ steps.run_sentinel.outputs.summary }}"
+            git push
+          fi
+
+      - name: Open or update GitHub Issue on actionable price drops / new free models
+        if: steps.run_sentinel.outputs.actionable == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const bodyPath = 'data/sentinel/alert_issue_body.md';
+            if (!fs.existsSync(bodyPath)) return;
+            const body = fs.readFileSync(bodyPath, 'utf8');
+            const title = 'OpenRouter Sentinel Alerts — Live Price Drops & Free Models';
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'sentinel-alert',
+              per_page: 5,
+            });
+            if (issues.length > 0) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: issues[0].number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+                labels: ['sentinel-alert'],
+              });
+            }
