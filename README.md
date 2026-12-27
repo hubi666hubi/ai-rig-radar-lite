@@ -84,6 +84,24 @@ Zero-dependency templates for continuous OpenRouter tracking and local AI coding
 - **Local stdio MCP Server:** `mcp/ai_rig_radar_mcp.py` implements JSON-RPC 2.0 over stdio (protocol `2024-11-05`) with zero external packages for Claude Code, Cursor, Windsurf, and Cline. Exposes 4 tools: `check_vram_fit`, `compare_rigs`, `openrouter_arbitrage`, and `generate_cli_command` *(expects the companion Core/Pro `data.json`, `live_diff_teaser.json`, and `live_diff_details.json` files under `../web_showcase_v5/public/`)*.
 - **n8n Webhook Alert Template:** `automation/n8n_openrouter_alert_workflow.json` polls the live Sentinel alerts feed (`https://data-oracle-openrouter-sentinel.hubi666hubi.workers.dev/api/alerts`) every 6 hours, filters for `actionable_count > 0`, formats a compact summary, and posts to `$env.DISCORD_WEBHOOK_URL` (no secrets stored inside the JSON).
 
+## Live Remote Edge MCP Server (v6.0)
+
+Connect directly from Cursor, Claude Desktop, or any remote MCP client with zero local install:
+
+- **Endpoint:** `https://data-oracle-mcp.hubi666hubi.workers.dev/mcp`
+- **Protocol:** JSON-RPC 2.0 (MCP `2024-11-05`)
+- **5 live tools:** `check_vram_fit`, `compare_rigs`, `openrouter_arbitrage`, `generate_cli_command`, `validate_ksef_nip_and_totals`
+
+```json
+{
+  "mcpServers": {
+    "data-oracle-edge": {
+      "url": "https://data-oracle-mcp.hubi666hubi.workers.dev/mcp"
+    }
+  }
+}
+```
+
 ## Full Edition & Product Ladder
 
 - **Interactive Browser Showcase (Live):** Hardware auto-sizing calculator & matrix preview ([data-oracle-labs-radar.hubi666hubi.workers.dev](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite))
@@ -91,7 +109,7 @@ Zero-dependency templates for continuous OpenRouter tracking and local AI coding
 - **Companion Dataset (Hugging Face):** LITE matrix + live OpenRouter free endpoints ([horus73/ai-rig-radar-lite](https://huggingface.co/datasets/horus73/ai-rig-radar-lite))
 - **`$0+` Lead Magnet (Gumroad):** 13 `VER` / 78-row starter bundle + quick-start cheat sheet ([ai-rig-radar-2027-lite](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)) — *v4.0 GitHub/HF CSV adds `tencent/hy4.1-flash` (`14 VER / 84 rows`)*
 - **`$29` Core:** Full 37-model / 222-row dataset (`CSV` / `JSONL` / `DuckDB`) + AI Rig Radar scanner & upgrade simulator ([ai-rig-radar-2027-core](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core))
-- **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities ([ai-rig-radar-2027-pro](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro))
+- **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities, now including **Full-Stack Pro v6.0** (Docker Compose on `:8080`, Python 3.12 + SQLite WAL, 4-tab Vite HUD, deterministic KSeF NIP/VAT validator, 12-control NIS2/EU AI Act audit, SHA-256 hash-chained ledger, 43/43 tests) ([ai-rig-radar-2027-pro](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro))
 - **`$15/mo` Live Oracle Pass:** Weekly refreshed matrices, model/price deltas, and arbitrage briefs
 
 ---
