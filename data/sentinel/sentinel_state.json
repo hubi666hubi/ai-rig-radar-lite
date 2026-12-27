@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-27T17:33:00Z",
-  "raw_sha256_prefix": "c39961fee89dc213",
+  "generated_at_utc": "2026-12-27T21:37:19Z",
+  "raw_sha256_prefix": "afd384433f08128f",
   "headline_stats": {
     "total_endpoints": 496,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 0,
-    "price_hikes_25pct_plus": 0,
+    "price_drops_10pct_plus": 2,
+    "price_hikes_25pct_plus": 1,
     "removed_endpoints": 0
   },
   "prices": {
@@ -194,16 +194,16 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.02,
+      "completion": 0.1,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "prompt": 0.015,
-      "completion": 0.086,
+      "prompt": 0.023,
+      "completion": 0.135,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -322,8 +322,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "prompt": 0.485,
-      "completion": 1.466,
+      "prompt": 0.5,
+      "completion": 1.337,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1266,8 +1266,8 @@
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.02,
+      "completion": 0.1,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
