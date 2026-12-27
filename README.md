@@ -86,7 +86,7 @@ Zero-dependency templates for continuous OpenRouter tracking and local AI coding
 
 ## Live Remote Edge MCP Server (hosted v6.0.0)
 
-The currently hosted endpoint reports version `6.0.0` with 15 embedded models and 8 hardware rigs. This is separate from the bundled Full-Stack Pro v6.0.1 release; the hosted Worker has not yet been upgraded.
+The currently hosted endpoint reports version `6.0.0` with 15 embedded models and 8 hardware rigs. This is separate from the bundled Full-Stack Pro v6.0.2-rc3 release candidate; the hosted Worker has not yet been upgraded.
 
 Connect directly from Cursor, Claude Desktop, or any remote MCP client with zero local install:
 
@@ -111,7 +111,7 @@ Connect directly from Cursor, Claude Desktop, or any remote MCP client with zero
 - **Companion Dataset (Hugging Face):** LITE matrix + live OpenRouter free endpoints ([horus73/ai-rig-radar-lite](https://huggingface.co/datasets/horus73/ai-rig-radar-lite))
 - **`$0+` Lead Magnet (Gumroad):** 13 `VER` / 78-row starter bundle + quick-start cheat sheet ([ai-rig-radar-2027-lite](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)) — *v4.0 GitHub/HF CSV adds `tencent/hy4.1-flash` (`14 VER / 84 rows`)*
 - **`$29` Core:** Full 37-model / 222-row dataset (`CSV` / `JSONL` / `DuckDB`) + AI Rig Radar scanner & upgrade simulator ([ai-rig-radar-2027-core](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core))
-- **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities, now including **Full-Stack Pro v6.0.1** (Docker Compose on `:8080`, Python 3.12 + SQLite WAL, 4-tab Vite HUD, deterministic KSeF NIP/VAT validator, 12-control NIS2/EU AI Act audit, and SHA-256 hash-chained ledger) ([ai-rig-radar-2027-pro](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro))
+- **`$79` Pro Bundle:** Complete Data Oracle Labs suite + Shadow-Router / multi-tool utilities, now including **Full-Stack Pro v6.0.2-rc3 (release candidate)** (Docker Compose on `:8080`, Python 3.12 + SQLite WAL, 4-tab Vite HUD, new command palette (`Ctrl/Cmd+K`), deterministic KSeF NIP/VAT validator, 12-control NIS2/EU AI Act audit, and SHA-256 hash-chained ledger) ([ai-rig-radar-2027-pro](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_pro))
 - **`$15/mo` Live Oracle Pass:** Weekly refreshed matrices, model/price deltas, and arbitrage briefs
 
 ---
