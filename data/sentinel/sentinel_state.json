@@ -1,19 +1,19 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-28T03:31:30Z",
-  "raw_sha256_prefix": "df7daaacdce097c9",
+  "generated_at_utc": "2026-12-28T14:55:11Z",
+  "raw_sha256_prefix": "ebb089f056caf344",
   "headline_stats": {
-    "total_endpoints": 496,
+    "total_endpoints": 491,
     "free_endpoints": 18,
     "open_weight_endpoints": 233,
-    "context_1m_plus_endpoints": 263,
+    "context_1m_plus_endpoints": 261,
     "unique_providers": 67
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 1,
+    "price_drops_10pct_plus": 2,
     "price_hikes_25pct_plus": 3,
-    "removed_endpoints": 0
+    "removed_endpoints": 5
   },
   "prices": {
     "moonshotai/kimi-k3.2-flash": {
@@ -106,7 +106,7 @@
     },
     "meta/muse-glimmer-1.5": {
       "name": "Meta: Muse Glimmer 1.5",
-      "prompt": 0.29,
+      "prompt": 0.3,
       "completion": 1.2,
       "context_length": 1048576,
       "is_free": false,
@@ -202,8 +202,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "prompt": 0.023,
-      "completion": 0.135,
+      "prompt": 0.024,
+      "completion": 0.143,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -834,8 +834,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "prompt": 0.098,
-      "completion": 0.294,
+      "prompt": 0.04,
+      "completion": 0.3,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1002,8 +1002,8 @@
     },
     "inclusionai/ling-3.1-flash": {
       "name": "inclusionAI: Ling 3.1 Flash",
-      "prompt": 0.075,
-      "completion": 0.225,
+      "prompt": 0.4,
+      "completion": 1.2,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2434,8 +2434,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.0562,
-      "completion": 0.1688,
+      "prompt": 0.075,
+      "completion": 0.225,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.07,
-      "completion": 0.117,
+      "prompt": 0.06,
+      "completion": 0.1,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2648,27 +2648,11 @@
       "is_free": false,
       "is_open_weight": false
     },
-    "google/gemini-3.1-flash-lite-preview": {
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "prompt": 0.25,
-      "completion": 1.5,
-      "context_length": 1048576,
-      "is_free": false,
-      "is_open_weight": false
-    },
     "bytedance-seed/seed-2.0-mini": {
       "name": "ByteDance Seed: Seed-2.0-Mini",
       "prompt": 0.1,
       "completion": 0.4,
       "context_length": 262144,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    "google/gemini-3.1-flash-image-preview": {
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "prompt": 0.5,
-      "completion": 3.0,
-      "context_length": 65536,
       "is_free": false,
       "is_open_weight": false
     },
@@ -3056,14 +3040,6 @@
       "is_free": false,
       "is_open_weight": false
     },
-    "google/gemini-3-pro-image-preview": {
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "prompt": 2.0,
-      "completion": 12.0,
-      "context_length": 65536,
-      "is_free": false,
-      "is_open_weight": false
-    },
     "openai/gpt-5.1": {
       "name": "OpenAI: GPT-5.1",
       "prompt": 1.25,
@@ -3320,14 +3296,6 @@
       "is_free": false,
       "is_open_weight": false
     },
-    "anthropic/claude-opus-4.1:batch": {
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "prompt": 7.5,
-      "completion": 37.5,
-      "context_length": 200000,
-      "is_free": false,
-      "is_open_weight": false
-    },
     "mistralai/codestral-2508": {
       "name": "Mistral: Codestral 2508",
       "prompt": 0.3,
@@ -3410,8 +3378,8 @@
     },
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
       "name": "Venice: Uncensored",
-      "prompt": 0.1,
-      "completion": 0.45,
+      "prompt": 0.2,
+      "completion": 0.9,
       "context_length": 128000,
       "is_free": false,
       "is_open_weight": true
@@ -3455,14 +3423,6 @@
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
-    },
-    "google/gemini-2.5-pro-preview": {
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "prompt": 1.25,
-      "completion": 10.0,
-      "context_length": 1048576,
-      "is_free": false,
-      "is_open_weight": false
     },
     "deepseek/deepseek-r1-0528": {
       "name": "DeepSeek: R1 0528",
