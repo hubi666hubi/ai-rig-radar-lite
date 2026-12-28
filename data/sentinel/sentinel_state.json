@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-27T21:37:19Z",
-  "raw_sha256_prefix": "afd384433f08128f",
+  "generated_at_utc": "2026-12-28T03:31:30Z",
+  "raw_sha256_prefix": "df7daaacdce097c9",
   "headline_stats": {
     "total_endpoints": 496,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 2,
-    "price_hikes_25pct_plus": 1,
+    "price_drops_10pct_plus": 1,
+    "price_hikes_25pct_plus": 3,
     "removed_endpoints": 0
   },
   "prices": {
@@ -826,16 +826,16 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.075,
-      "completion": 0.3,
+      "prompt": 0.15,
+      "completion": 0.6,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "prompt": 0.04,
-      "completion": 0.3,
+      "prompt": 0.098,
+      "completion": 0.294,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1594,8 +1594,8 @@
     },
     "qwen/qwen3.8-27b": {
       "name": "Qwen: Qwen3.8 27B",
-      "prompt": 0.04,
-      "completion": 2.3,
+      "prompt": 0.06,
+      "completion": 1.96,
       "context_length": 1024000,
       "is_free": false,
       "is_open_weight": true
@@ -1674,8 +1674,8 @@
     },
     "nvidia/nemotron-3.5-lightning": {
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "prompt": 0.025,
-      "completion": 0.1,
+      "prompt": 0.05,
+      "completion": 0.16,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.069,
-      "completion": 0.116,
+      "prompt": 0.07,
+      "completion": 0.117,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
