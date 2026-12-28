@@ -7,6 +7,7 @@ Free, MIT-licensed sample slice from **AI Rig Radar 2027**: a local LLM hardware
 > **Try the live calculator -> [AI Rig Radar 2027 Interactive Showcase](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)**  
 > **Get it on Gumroad -> [Free LITE (`$0+`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite) · [Core (`$29`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core) · [Explore Pro Bundle (`$79`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=lite_to_pro)**
 
+The LITE download and raw GitHub/Hugging Face CSVs use the same 84-row sample: 14 models labelled VER × 6 quantizations, including tencent/hy4.1-flash. The Hugging Face Dataset Viewer currently shows 78 rows for rig_radar_lite and 18 for openrouter_free; use the raw CSV until the Viewer refresh is confirmed.
 ---
 
 ## Transparency & Honesty Labels
