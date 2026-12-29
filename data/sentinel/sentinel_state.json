@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-28T14:55:11Z",
-  "raw_sha256_prefix": "ebb089f056caf344",
+  "generated_at_utc": "2026-12-29T01:19:05Z",
+  "raw_sha256_prefix": "7c386bd66c4a4914",
   "headline_stats": {
     "total_endpoints": 491,
     "free_endpoints": 18,
@@ -11,9 +11,9 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 2,
-    "price_hikes_25pct_plus": 3,
-    "removed_endpoints": 5
+    "price_drops_10pct_plus": 4,
+    "price_hikes_25pct_plus": 1,
+    "removed_endpoints": 0
   },
   "prices": {
     "moonshotai/kimi-k3.2-flash": {
@@ -202,8 +202,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "prompt": 0.024,
-      "completion": 0.143,
+      "prompt": 0.023,
+      "completion": 0.135,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2434,8 +2434,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.075,
-      "completion": 0.225,
+      "prompt": 0.0638,
+      "completion": 0.1913,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.06,
-      "completion": 0.1,
+      "prompt": 0.08,
+      "completion": 0.133,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3314,8 +3314,8 @@
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.07,
+      "completion": 0.28,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3370,16 +3370,16 @@
     },
     "qwen/qwen3-235b-a22b-2507": {
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "prompt": 0.14,
-      "completion": 0.8,
+      "prompt": 0.09,
+      "completion": 0.55,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
     },
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
       "name": "Venice: Uncensored",
-      "prompt": 0.2,
-      "completion": 0.9,
+      "prompt": 0.1,
+      "completion": 0.45,
       "context_length": 128000,
       "is_free": false,
       "is_open_weight": true
