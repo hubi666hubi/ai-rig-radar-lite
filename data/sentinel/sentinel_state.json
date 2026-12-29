@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-29T14:03:23Z",
-  "raw_sha256_prefix": "56ef9320c29b52b1",
+  "generated_at_utc": "2026-12-29T22:53:47Z",
+  "raw_sha256_prefix": "eb714ba5c166d80d",
   "headline_stats": {
     "total_endpoints": 491,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 2,
-    "price_hikes_25pct_plus": 2,
+    "price_drops_10pct_plus": 3,
+    "price_hikes_25pct_plus": 1,
     "removed_endpoints": 0
   },
   "prices": {
@@ -258,8 +258,8 @@
     },
     "qwen/qwen4-35b-a3b": {
       "name": "Qwen: Qwen4 35B A3B",
-      "prompt": 0.02,
-      "completion": 0.15,
+      "prompt": 0.06,
+      "completion": 0.36,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -322,8 +322,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "prompt": 0.5,
-      "completion": 1.337,
+      "prompt": 0.489,
+      "completion": 1.467,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -826,8 +826,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.075,
+      "completion": 0.3,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2034,8 +2034,8 @@
     },
     "z-ai/glm-5.2": {
       "name": "Z.ai: GLM 5.2",
-      "prompt": 0.62,
-      "completion": 2.42,
+      "prompt": 0.065,
+      "completion": 5.2,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2362,7 +2362,7 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "prompt": 0.89,
+      "prompt": 0.8789,
       "completion": 1.5069,
       "context_length": 1048576,
       "is_free": false,
@@ -2434,8 +2434,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.075,
-      "completion": 0.225,
+      "prompt": 0.0638,
+      "completion": 0.1913,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.083,
-      "completion": 0.139,
+      "prompt": 0.103,
+      "completion": 0.173,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
