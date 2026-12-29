@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-29T01:19:05Z",
-  "raw_sha256_prefix": "7c386bd66c4a4914",
+  "generated_at_utc": "2026-12-29T14:03:23Z",
+  "raw_sha256_prefix": "56ef9320c29b52b1",
   "headline_stats": {
     "total_endpoints": 491,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 4,
-    "price_hikes_25pct_plus": 1,
+    "price_drops_10pct_plus": 2,
+    "price_hikes_25pct_plus": 2,
     "removed_endpoints": 0
   },
   "prices": {
@@ -194,15 +194,15 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "prompt": 0.02,
-      "completion": 0.1,
+      "prompt": 0.015,
+      "completion": 0.06,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "prompt": 0.023,
+      "prompt": 0.038,
       "completion": 0.135,
       "context_length": 1048576,
       "is_free": false,
@@ -610,8 +610,8 @@
     },
     "thinkingmachines/inkling-2-small": {
       "name": "Thinking Machines: Inkling 2 Small",
-      "prompt": 0.15,
-      "completion": 0.5,
+      "prompt": 0.19,
+      "completion": 1.5,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1266,8 +1266,8 @@
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "prompt": 0.02,
-      "completion": 0.1,
+      "prompt": 0.015,
+      "completion": 0.06,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
@@ -2434,8 +2434,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.0638,
-      "completion": 0.1913,
+      "prompt": 0.075,
+      "completion": 0.225,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.08,
-      "completion": 0.133,
+      "prompt": 0.083,
+      "completion": 0.139,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
