@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-30T03:51:30Z",
-  "raw_sha256_prefix": "fb49e221afae392a",
+  "generated_at_utc": "2026-12-30T13:15:27Z",
+  "raw_sha256_prefix": "eb7e2a8472099a28",
   "headline_stats": {
     "total_endpoints": 491,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 2,
-    "price_hikes_25pct_plus": 2,
+    "price_drops_10pct_plus": 1,
+    "price_hikes_25pct_plus": 3,
     "removed_endpoints": 0
   },
   "prices": {
@@ -194,16 +194,16 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "prompt": 0.015,
-      "completion": 0.06,
+      "prompt": 0.15,
+      "completion": 0.6,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "prompt": 0.038,
-      "completion": 0.135,
+      "prompt": 0.05,
+      "completion": 0.15,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -322,8 +322,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "prompt": 0.467,
-      "completion": 1.366,
+      "prompt": 0.496,
+      "completion": 1.451,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1266,8 +1266,8 @@
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "prompt": 0.015,
-      "completion": 0.06,
+      "prompt": 0.15,
+      "completion": 0.6,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
@@ -2362,8 +2362,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "prompt": 0.89,
-      "completion": 1.5069,
+      "prompt": 0.9,
+      "completion": 1.7,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2434,8 +2434,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.0638,
-      "completion": 0.1913,
+      "prompt": 0.0455,
+      "completion": 0.221,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.059,
-      "completion": 0.098,
+      "prompt": 0.061,
+      "completion": 0.103,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3322,8 +3322,8 @@
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "prompt": 0.09,
-      "completion": 0.3,
+      "prompt": 0.1,
+      "completion": 0.32,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
