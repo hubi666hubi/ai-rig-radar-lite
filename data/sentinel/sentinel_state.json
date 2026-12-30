@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-30T13:15:27Z",
-  "raw_sha256_prefix": "eb7e2a8472099a28",
+  "generated_at_utc": "2026-12-30T23:00:16Z",
+  "raw_sha256_prefix": "d0277b341f7f2781",
   "headline_stats": {
     "total_endpoints": 491,
     "free_endpoints": 18,
@@ -12,7 +12,7 @@
   "diff_counts": {
     "new_free_models": 0,
     "price_drops_10pct_plus": 1,
-    "price_hikes_25pct_plus": 3,
+    "price_hikes_25pct_plus": 1,
     "removed_endpoints": 0
   },
   "prices": {
@@ -322,8 +322,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "prompt": 0.496,
-      "completion": 1.451,
+      "prompt": 0.458,
+      "completion": 1.338,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -826,8 +826,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.075,
+      "completion": 0.3,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2362,8 +2362,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "prompt": 0.9,
-      "completion": 1.7,
+      "prompt": 0.8991,
+      "completion": 1.7982,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2458,8 +2458,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.061,
-      "completion": 0.103,
+      "prompt": 0.087,
+      "completion": 0.146,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
