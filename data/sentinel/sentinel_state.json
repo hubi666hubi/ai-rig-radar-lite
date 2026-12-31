@@ -1,19 +1,19 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-31T13:33:05Z",
-  "raw_sha256_prefix": "a5e69daca1e1cd32",
+  "generated_at_utc": "2026-12-31T22:53:13Z",
+  "raw_sha256_prefix": "070ffce646747f7a",
   "headline_stats": {
-    "total_endpoints": 488,
+    "total_endpoints": 489,
     "free_endpoints": 18,
-    "open_weight_endpoints": 230,
-    "context_1m_plus_endpoints": 261,
+    "open_weight_endpoints": 231,
+    "context_1m_plus_endpoints": 260,
     "unique_providers": 66
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 4,
-    "price_hikes_25pct_plus": 2,
-    "removed_endpoints": 3
+    "price_drops_10pct_plus": 3,
+    "price_hikes_25pct_plus": 1,
+    "removed_endpoints": 0
   },
   "prices": {
     "moonshotai/kimi-k3.2-flash": {
@@ -312,6 +312,14 @@
       "is_free": false,
       "is_open_weight": true
     },
+    "z-ai/glm-5.4:tee": {
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "prompt": 1.4,
+      "completion": 4.4,
+      "context_length": 262144,
+      "is_free": false,
+      "is_open_weight": true
+    },
     "amazon/ergo-1.0": {
       "name": "Amazon Ergo",
       "prompt": 1.0,
@@ -322,8 +330,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "prompt": 0.468,
-      "completion": 1.403,
+      "prompt": 0.44,
+      "completion": 1.317,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -826,8 +834,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.075,
+      "completion": 0.3,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1346,8 +1354,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "prompt": 0.13,
-      "completion": 0.59,
+      "prompt": 0.05,
+      "completion": 0.24,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1546,9 +1554,9 @@
     },
     "~z-ai/glm-latest:tee": {
       "name": "Z.ai: GLM Latest (TEE)",
-      "prompt": 1.8,
-      "completion": 5.75,
-      "context_length": 1048576,
+      "prompt": 1.4,
+      "completion": 4.4,
+      "context_length": 262144,
       "is_free": false,
       "is_open_weight": false
     },
@@ -3522,8 +3530,8 @@
     },
     "google/gemma-3-4b-it": {
       "name": "Google: Gemma 3 4B",
-      "prompt": 0.04,
-      "completion": 0.05,
+      "prompt": 0.05,
+      "completion": 0.1,
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
