@@ -1,21 +1,29 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2027-01-01T14:00:25Z",
-  "raw_sha256_prefix": "20c77218176e4b0c",
+  "generated_at_utc": "2027-01-01T22:57:10Z",
+  "raw_sha256_prefix": "336445d84d7474b9",
   "headline_stats": {
-    "total_endpoints": 489,
+    "total_endpoints": 490,
     "free_endpoints": 18,
-    "open_weight_endpoints": 231,
-    "context_1m_plus_endpoints": 260,
-    "unique_providers": 66
+    "open_weight_endpoints": 232,
+    "context_1m_plus_endpoints": 261,
+    "unique_providers": 67
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 3,
-    "price_hikes_25pct_plus": 6,
+    "price_drops_10pct_plus": 1,
+    "price_hikes_25pct_plus": 3,
     "removed_endpoints": 0
   },
   "prices": {
+    "river/river-1-base": {
+      "name": "River: River-1 Base",
+      "prompt": 0.5,
+      "completion": 2.5,
+      "context_length": 1048576,
+      "is_free": false,
+      "is_open_weight": true
+    },
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
       "prompt": 0.3,
@@ -146,16 +154,16 @@
     },
     "mistralai/mistral-5-flash": {
       "name": "Mistral: Mistral 5 Flash",
-      "prompt": 0.084,
-      "completion": 0.24,
+      "prompt": 0.168,
+      "completion": 0.48,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
     },
     "mistralai/mistral-5-nano": {
       "name": "Mistral: Mistral 5 Nano",
-      "prompt": 0.042,
-      "completion": 0.12,
+      "prompt": 0.084,
+      "completion": 0.24,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -834,8 +842,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.15,
-      "completion": 0.6,
+      "prompt": 0.075,
+      "completion": 0.3,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2442,8 +2450,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.0329,
-      "completion": 0.1206,
+      "prompt": 0.0455,
+      "completion": 0.221,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
