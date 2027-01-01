@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2027-01-01T04:12:56Z",
-  "raw_sha256_prefix": "89f76f3a6be20e8c",
+  "generated_at_utc": "2027-01-01T14:00:25Z",
+  "raw_sha256_prefix": "20c77218176e4b0c",
   "headline_stats": {
     "total_endpoints": 489,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 4,
-    "price_hikes_25pct_plus": 4,
+    "price_drops_10pct_plus": 3,
+    "price_hikes_25pct_plus": 6,
     "removed_endpoints": 0
   },
   "prices": {
@@ -330,8 +330,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "prompt": 0.44,
-      "completion": 1.317,
+      "prompt": 0.409,
+      "completion": 1.226,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1426,16 +1426,16 @@
     },
     "google/gemini-3.8-flash": {
       "name": "Google: Gemini 3.8 Flash",
-      "prompt": 0.825,
-      "completion": 4.125,
+      "prompt": 1.65,
+      "completion": 8.25,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
     },
     "google/gemini-3.8-flash:batch": {
       "name": "Google: Gemini 3.8 Flash (batch)",
-      "prompt": 0.375,
-      "completion": 1.875,
+      "prompt": 0.75,
+      "completion": 3.75,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
@@ -1626,16 +1626,16 @@
     },
     "google/gemini-3.7-flash": {
       "name": "Google: Gemini 3.7 Flash",
-      "prompt": 0.75,
-      "completion": 3.75,
+      "prompt": 1.5,
+      "completion": 7.5,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
     },
     "google/gemini-3.7-flash:batch": {
       "name": "Google: Gemini 3.7 Flash (batch)",
-      "prompt": 0.375,
-      "completion": 1.875,
+      "prompt": 0.75,
+      "completion": 3.75,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
@@ -1794,16 +1794,16 @@
     },
     "google/gemini-3.6-flash": {
       "name": "Google: Gemini 3.6 Flash",
-      "prompt": 0.75,
-      "completion": 3.75,
+      "prompt": 1.5,
+      "completion": 7.5,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
     },
     "google/gemini-3.6-flash:batch": {
       "name": "Google: Gemini 3.6 Flash (batch)",
-      "prompt": 0.375,
-      "completion": 1.875,
+      "prompt": 0.75,
+      "completion": 3.75,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": false
@@ -2466,8 +2466,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.079,
-      "completion": 0.132,
+      "prompt": 0.059,
+      "completion": 0.098,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3098,8 +3098,8 @@
     },
     "openai/gpt-oss-safeguard-20b": {
       "name": "OpenAI: gpt-oss-safeguard-20b",
-      "prompt": 0.17,
-      "completion": 0.36,
+      "prompt": 0.07,
+      "completion": 0.2,
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
@@ -3770,8 +3770,8 @@
     },
     "meta-llama/llama-3.1-8b-instruct": {
       "name": "Meta: Llama 3.1 8B Instruct",
-      "prompt": 0.05,
-      "completion": 0.08,
+      "prompt": 0.02,
+      "completion": 0.04,
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
