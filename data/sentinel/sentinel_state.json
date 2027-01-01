@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2026-12-31T22:53:13Z",
-  "raw_sha256_prefix": "070ffce646747f7a",
+  "generated_at_utc": "2027-01-01T04:12:56Z",
+  "raw_sha256_prefix": "89f76f3a6be20e8c",
   "headline_stats": {
     "total_endpoints": 489,
     "free_endpoints": 18,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 3,
-    "price_hikes_25pct_plus": 1,
+    "price_drops_10pct_plus": 4,
+    "price_hikes_25pct_plus": 4,
     "removed_endpoints": 0
   },
   "prices": {
@@ -834,8 +834,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.075,
-      "completion": 0.3,
+      "prompt": 0.15,
+      "completion": 0.6,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1354,8 +1354,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "prompt": 0.05,
-      "completion": 0.24,
+      "prompt": 0.13,
+      "completion": 0.59,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2322,7 +2322,7 @@
     },
     "qwen/qwen3.6-27b": {
       "name": "Qwen: Qwen3.6 27B",
-      "prompt": 0.45,
+      "prompt": 0.32,
       "completion": 3.2,
       "context_length": 262144,
       "is_free": false,
@@ -2442,8 +2442,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.0455,
-      "completion": 0.221,
+      "prompt": 0.0329,
+      "completion": 0.1206,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2466,8 +2466,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.059,
-      "completion": 0.098,
+      "prompt": 0.079,
+      "completion": 0.132,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -2674,8 +2674,8 @@
     },
     "qwen/qwen3.5-27b": {
       "name": "Qwen: Qwen3.5-27B",
-      "prompt": 0.26,
-      "completion": 2.6,
+      "prompt": 0.195,
+      "completion": 1.56,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3530,8 +3530,8 @@
     },
     "google/gemma-3-4b-it": {
       "name": "Google: Gemma 3 4B",
-      "prompt": 0.05,
-      "completion": 0.1,
+      "prompt": 0.04,
+      "completion": 0.05,
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
@@ -3770,8 +3770,8 @@
     },
     "meta-llama/llama-3.1-8b-instruct": {
       "name": "Meta: Llama 3.1 8B Instruct",
-      "prompt": 0.02,
-      "completion": 0.04,
+      "prompt": 0.05,
+      "completion": 0.08,
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
