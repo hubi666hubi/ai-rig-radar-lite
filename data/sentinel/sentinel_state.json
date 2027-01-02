@@ -1,7 +1,7 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2027-01-01T22:57:10Z",
-  "raw_sha256_prefix": "336445d84d7474b9",
+  "generated_at_utc": "2027-01-02T03:48:04Z",
+  "raw_sha256_prefix": "0b68b91c3ba8174b",
   "headline_stats": {
     "total_endpoints": 490,
     "free_endpoints": 18,
@@ -11,7 +11,7 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 1,
+    "price_drops_10pct_plus": 3,
     "price_hikes_25pct_plus": 3,
     "removed_endpoints": 0
   },
@@ -842,8 +842,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "prompt": 0.075,
-      "completion": 0.3,
+      "prompt": 0.15,
+      "completion": 0.6,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -1362,8 +1362,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "prompt": 0.13,
-      "completion": 0.59,
+      "prompt": 0.05,
+      "completion": 0.24,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2434,8 +2434,8 @@
     },
     "z-ai/glm-5.1": {
       "name": "Z.ai: GLM 5.1",
-      "prompt": 1.95,
-      "completion": 6.2,
+      "prompt": 1.19,
+      "completion": 3.74,
       "context_length": 204800,
       "is_free": false,
       "is_open_weight": true
@@ -2450,8 +2450,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "prompt": 0.0455,
-      "completion": 0.221,
+      "prompt": 0.0329,
+      "completion": 0.1206,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3314,8 +3314,8 @@
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "prompt": 0.07,
-      "completion": 0.28,
+      "prompt": 0.15,
+      "completion": 0.6,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
@@ -3778,8 +3778,8 @@
     },
     "meta-llama/llama-3.1-8b-instruct": {
       "name": "Meta: Llama 3.1 8B Instruct",
-      "prompt": 0.02,
-      "completion": 0.04,
+      "prompt": 0.05,
+      "completion": 0.08,
       "context_length": 131072,
       "is_free": false,
       "is_open_weight": true
