@@ -1,9 +1,9 @@
 {
   "schema_version": "5.1",
-  "generated_at_utc": "2027-01-02T03:48:04Z",
-  "raw_sha256_prefix": "0b68b91c3ba8174b",
+  "generated_at_utc": "2027-01-02T12:41:51Z",
+  "raw_sha256_prefix": "e0b2f76008493254",
   "headline_stats": {
-    "total_endpoints": 490,
+    "total_endpoints": 491,
     "free_endpoints": 18,
     "open_weight_endpoints": 232,
     "context_1m_plus_endpoints": 261,
@@ -11,8 +11,8 @@
   },
   "diff_counts": {
     "new_free_models": 0,
-    "price_drops_10pct_plus": 3,
-    "price_hikes_25pct_plus": 3,
+    "price_drops_10pct_plus": 0,
+    "price_hikes_25pct_plus": 2,
     "removed_endpoints": 0
   },
   "prices": {
@@ -1120,6 +1120,14 @@
       "is_free": false,
       "is_open_weight": false
     },
+    "upstage/solar-mini4": {
+      "name": "Upstage: Solar Mini 4",
+      "prompt": 0.05,
+      "completion": 0.2,
+      "context_length": 524288,
+      "is_free": false,
+      "is_open_weight": false
+    },
     "cohere/command-a-plus": {
       "name": "Cohere: Command A+",
       "prompt": 0.3,
@@ -1362,8 +1370,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "prompt": 0.05,
-      "completion": 0.24,
+      "prompt": 0.13,
+      "completion": 0.59,
       "context_length": 1048576,
       "is_free": false,
       "is_open_weight": true
@@ -2474,8 +2482,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "prompt": 0.059,
-      "completion": 0.098,
+      "prompt": 0.083,
+      "completion": 0.14,
       "context_length": 262144,
       "is_free": false,
       "is_open_weight": true
