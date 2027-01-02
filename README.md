@@ -2,11 +2,11 @@
 
 Free, MIT-licensed sample slice from **AI Rig Radar 2027**: a local LLM hardware compatibility, MoE active-parameter, GQA KV-cache, and quantization matrix in DuckDB-ready CSV format.
 
-> **This repo is the free LITE sample (14 `VER` flagship models × 6 quantizations = 84 rows, incl. `tencent/hy4.1-flash`).**  
-> Need the full **37-model / 222-row matrix** (14 `VER` + 23 `EST`), interactive **hardware auto-scanner + upgrade simulator** (`RTX 4090`, `RTX 5090`, `Strix Halo 128 GB`, `Mac mini M5 Pro 64 GB`, `M5 Ultra 96/256/512 GB`), local **Cyber-HUD**, and **CSV/JSONL/DuckDB** exports?  
-> **Try the live calculator -> [AI Rig Radar 2027 Interactive Showcase](https://data-oracle-labs-radar.hubi666hubi.workers.dev/?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite)**  
-> **Get it on Gumroad -> [Free LITE (`$0+`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-lite?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_lite) · [Core (`$29`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=ai_rig_radar_core) · [Explore Pro Bundle (`$79`)](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-pro?utm_source=github&utm_medium=readme&utm_campaign=lite_to_pro)**
-
+> **This repo is the free LITE sample: 14 models labelled `VER` × 6 quantizations = 84 rows.**
+>
+> Need the full **37-model / 222-row matrix**, hardware scanner and upgrade simulator? **[Get Core — $29](https://oraclepantheon.gumroad.com/l/ai-rig-radar-2027-core?utm_source=github&utm_medium=readme&utm_campaign=lite_to_core)**.
+>
+> Dataset specifications marked `EST` are estimates; throughput figures are modeled, not measured benchmarks.
 The LITE download and raw GitHub/Hugging Face CSVs use the same 84-row sample: 14 models labelled VER × 6 quantizations, including tencent/hy4.1-flash. The Hugging Face Dataset Viewer currently shows 78 rows for rig_radar_lite and 18 for openrouter_free; use the raw CSV until the Viewer refresh is confirmed.
 ---
 
